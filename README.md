@@ -1,32 +1,21 @@
-![Charan SM — Java and full-stack web development](https://raw.githubusercontent.com/charan-sm07/charan-sm07/main/profile-cover.svg)
+![Charan SM · Java and full-stack developer](https://raw.githubusercontent.com/charan-sm07/charan-sm07/main/charan-midnight.svg)
 
-I’m an Information Technology student at V.S.B. Engineering College in Karur, graduating in 2027. I like working on the part of an app where a user’s question turns into a concrete answer: *Which appointment is open? What should I learn next? How do these products compare?*
+I’m an Information Technology student at V.S.B. Engineering College, Karur (Class of 2027). I build web apps that help people book appointments and plan what to learn next. At Infosys Springboard, I used Java to help shoppers compare the carbon footprint of their choices.
 
-**[Explore my portfolio](https://charan-portfolio-phi-puce.vercel.app/)** · [Download my résumé](https://charan-portfolio-phi-puce.vercel.app/Charan-SM-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/charan-sm-720b61295/)
+**[Portfolio](https://charan-portfolio-phi-puce.vercel.app/)** &nbsp; · &nbsp; [Résumé (PDF)](https://charan-portfolio-phi-puce.vercel.app/Charan-SM-Resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/charan-sm-720b61295/)
 
-## Three questions I’ve built for
+## Selected work
 
-**“When can I see a doctor?”**  
-[MediSlot AI](https://github.com/charan-sm07/AI-Powered-Hospital-Appointment-Scheduling-Agent) pairs a patient-facing scheduling chatbot with a dashboard where administrators manage doctor availability and track bookings.  
-`JavaScript` · `Node.js` · `Express.js` · `MongoDB`
+| Project | What I built |
+| :--- | :--- |
+| **[MediSlot AI](https://github.com/charan-sm07/AI-Powered-Hospital-Appointment-Scheduling-Agent)** | A patient-facing booking chatbot and an admin dashboard for doctor schedules and appointments. **JavaScript, Express, MongoDB.** |
+| **[Roadmap for Students](https://github.com/charan-sm07/roadmap-for-students)** | A learning platform where students explore study paths and track their progress. **React, Node.js, MongoDB.** |
+| **EcoBazaarX** | The application logic and data structures behind a carbon-footprint-aware shopping assistant. **Java · Infosys Springboard internship.** |
 
-**“What should I learn next?”**  
-[Roadmap for Students](https://github.com/charan-sm07/roadmap-for-students) lets students explore a structured learning path and track their progress. I built the interface in React and used Express and MongoDB for the backend.  
-`React` · `Node.js` · `Express.js` · `MongoDB`
+## Technical toolkit
 
-**“How does my shopping choice affect my carbon footprint?”**  
-For **EcoBazaarX**, my Infosys Springboard internship project, I wrote the Java application logic and worked on the data structures behind the shopping assistant’s carbon-footprint comparisons.  
-`Java` · `Data structures`
+**Languages** &nbsp; Java, JavaScript, SQL  
+**Web** &nbsp; React, Node.js, Express, HTML, CSS  
+**Data & delivery** &nbsp; MongoDB, MySQL, Git, GitHub, Vercel, Render
 
-## What I work with
-
-| Area | Tools and technologies |
-| --- | --- |
-| Application logic | Java, JavaScript |
-| Web interfaces | React, HTML, CSS |
-| Backend and data | Node.js, Express.js, MongoDB, MySQL, SQL |
-| Development and deployment | Git, GitHub, VS Code, Vercel, Render |
-
-I’ve also worked on responsive web applications during my full-stack internship at **Astonish Infotech**. Outside project work, I’m interested in computer networks and cloud computing.
-
-[View my certifications](https://charan-portfolio-phi-puce.vercel.app/#about) · [Find me on LeetCode](https://leetcode.com/u/charansm2005/) · [Email me](mailto:charansm2005@gmail.com)
+[Certifications](https://charan-portfolio-phi-puce.vercel.app/#about) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/charansm2005/) &nbsp; · &nbsp; [Email](mailto:charansm2005@gmail.com)

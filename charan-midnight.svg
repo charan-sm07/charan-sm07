@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="264" viewBox="0 0 1120 264" role="img" aria-labelledby="title"><title id="title">Charan SM · Java and full-stack developer</title>
+<defs><clipPath id="edge"><rect width="1120" height="264" rx="14"/></clipPath><linearGradient id="night"><stop stop-color="#121a32"/><stop offset="1" stop-color="#232846"/></linearGradient></defs>
+<g clip-path="url(#edge)"><rect width="1120" height="264" fill="url(#night)"/>
+<g transform="translate(887 131) rotate(-32)" fill="none" stroke="#e5a674"><ellipse rx="180" ry="84" opacity=".36"/><ellipse rx="147" ry="68" opacity=".57"/><ellipse rx="112" ry="50" opacity=".82"/><ellipse rx="78" ry="33"/><circle cx="147" r="7" fill="#f2bd96"/><circle cx="-112" r="5" fill="#fae5cc"/><circle cy="-84" r="4" fill="#fae5cc"/></g>
+<path d="M54 53h40" stroke="#e7aa7d" stroke-width="3"/>
+<text x="110" y="59" fill="#edbc99" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="3">SOFTWARE DEVELOPER</text>
+<text x="49" y="159" fill="#fff5e8" font-family="Georgia,serif" font-size="95">Charan <tspan font-style="italic" fill="#efb68f">SM</tspan></text>
+<text x="55" y="213" fill="#dadcea" font-family="Arial,sans-serif" font-size="25">Java &amp; full-stack web development</text></g></svg>
