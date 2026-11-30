@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 282" role="img" aria-labelledby="t"><title id="t">Charan SM — Java and full-stack development</title>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#315c49" stroke-width="1"/></pattern></defs>
+<rect width="1120" height="282" rx="14" fill="#153d32"/><path fill="url(#grid)" d="M710 0h410v282H710z"/>
+<g font-family="monospace" font-size="17" fill="#dbeba8" letter-spacing="2"><text x="48" y="54">SOFTWARE DEVELOPER</text></g>
+<text x="43" y="168" font-family="Georgia,serif" font-size="101" fill="#fcf9ed">Charan <tspan font-style="italic" fill="#d5ea95">SM.</tspan></text>
+<path stroke="#789d84" d="M49 194H635"/><text x="48" y="235" font-family="Arial,sans-serif" font-size="24" fill="#f3f3e4">Java &amp; full-stack web development</text>
+<g stroke="#173e31" stroke-width="3" stroke-linejoin="round">
+<path d="m766 204 134-61 139 56-135 62z" fill="#7baf99"/><path d="m766 204 138 57v11l-138-57z" fill="#53826e"/><path d="m904 261 135-62v11l-135 62z" fill="#436f5e"/>
+<path d="m766 139 134-61 139 56-135 62z" fill="#eee9d2"/><path d="m766 139 138 57v11l-138-57z" fill="#c2bfa6"/><path d="m904 196 135-62v11l-135 62z" fill="#a9b3a4"/>
+<path d="m766 74 134-61 139 56-135 62z" fill="#d7ed95"/><path d="m766 74 138 57v11L766 85z" fill="#aecc73"/><path d="m904 131 135-62v11l-135 62z" fill="#8ba959"/>
+<path d="m854 70-21 10 22 9m52-41 21-10 22 9m-76 37 32-32" fill="none" stroke-width="5"/></g></svg>
